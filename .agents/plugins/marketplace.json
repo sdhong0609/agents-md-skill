@@ -1,0 +1,22 @@
+{
+  "name": "agents-md-skill",
+  "interface": {
+    "displayName": "AGENTS.md Skills"
+  },
+  "plugins": [
+    {
+      "name": "write-agents-md",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sdhong0609/agents-md-skill.git",
+        "path": "./plugins/write-agents-md",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

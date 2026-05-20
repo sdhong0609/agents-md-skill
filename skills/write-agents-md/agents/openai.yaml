@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write AGENTS.md"
+  short_description: "Create lean agent instructions"
+  default_prompt: "Create or improve AGENTS.md for this project"

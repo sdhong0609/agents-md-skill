@@ -1,0 +1,28 @@
+{
+  "name": "write-agents-md",
+  "version": "0.1.0",
+  "description": "Create lean, evidence-backed AGENTS.md files for coding agents.",
+  "author": {
+    "name": "Hong",
+    "url": "https://github.com/sdhong0609"
+  },
+  "homepage": "https://github.com/sdhong0609/agents-md-skill",
+  "repository": "https://github.com/sdhong0609/agents-md-skill",
+  "license": "MIT",
+  "keywords": ["agents-md", "skills", "codex", "claude-code", "gemini-cli"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Write AGENTS.md",
+    "shortDescription": "Create lean agent instructions",
+    "longDescription": "Write, audit, and slim down AGENTS.md files by keeping only commands, traps, verification rules, and non-obvious project constraints that coding agents cannot infer from the repository.",
+    "developerName": "Hong",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/sdhong0609/agents-md-skill",
+    "defaultPrompt": [
+      "Use write-agents-md to create a lean AGENTS.md for this repository.",
+      "Use write-agents-md to audit this AGENTS.md and remove redundant context."
+    ],
+    "brandColor": "#10A37F"
+  }
+}
